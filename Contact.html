@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style2.css">
+    <title>Bienvenue sur Sugu Douman</title>
+</head>
+    
+<header>
+    <nav>
+        <ul>
+            <li><a href="Exo1.html">Acceuil</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#about">A propos</a></li>
+        </ul>
+    </nav>
+</header>
+<body>
+    <section id="hero">
+
+        <h1>Prise d'information </h1>
+        <p>Merci de renseigner ci dessous les imformations complementaires pour finaliser votre achat</p>
+        </section>
+        <section id="formulaire">
+            <h2>Formulaire d'achat</h2>
+            <form action="submit_form.php" method="post">
+                <label for="name">Nom :</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="surname">Prénom :</label>
+                <input type="text" id="surname" name="surname" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="phone">Numéro de Téléphone:</label>
+                <input type="tel" id="phone" name="phone">
+                
+                <label for="address">Adresse:</label>
+                <input type="text" id="address" name="address">
+                
+                <label for="message">Message (optionnel):</label><br>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea>
+
+                <label for="Choix"></label>
+                <select id="Choisissez une Option" name="Choix">
+                    <option value=>Paiment integrale</option>
+                    <option value=>Payez en 2 tranches</option>
+                    <option value=>Payez en 3 tranches</option>
+                
+                <input type="submit" value="Envoyer">
+            </form>        
+</body>
